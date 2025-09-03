@@ -1,0 +1,70 @@
+/* Basic styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #333;
+  color: white;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 10px;
+  color: white;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+h2 {
+  color: #333;
+}
+
+/* Form styling */
+#new-project {
+  padding: 5px;
+  margin-top: 10px;
+  width: 60%;
+}
+
+button {
+  padding: 6px 12px;
+  margin-left: 5px;
+  background: #333;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #555;
+}
+/* Smaller buttons for edit/delete */
+.edit-btn, .delete-btn {
+  padding: 3px 6px;
+  margin-left: 8px;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.edit-btn {
+  background: #007bff;
+}
+
+.edit-btn:hover {
+  background: #0056b3;
+}
+
+.delete-btn {
+  background: #d9534f;
+}
+
+.delete-btn:hover {
+  background: #b52b27;
+}
